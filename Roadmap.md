@@ -3,7 +3,6 @@ Battle VR is still in prototype phase but this is what the past, present and fut
 ## Prototype 3
 - ~~Project rewrite~~
 - ~~Add dummy graphics~~
-- Add dummy music
 - Add multiple weapons
 - Add game objective
 - Complete a game session E2E
