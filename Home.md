@@ -5,7 +5,7 @@ Welcome to the BattleVR wiki!
 
 ## Status
 
-BattleVR is still in active development. As of 25/7/16 the goal is on core mechanics and foundations for the game. Once this phase is over the next steps will be producing content/3d models/music/assets.
+BattleVR is still in active development. As of 25/7/16 the goal of this phase is on core mechanics and foundations for the game. Once this phase is over the next steps will be producing content/3d models/music/assets.
 
 ##Prerequisites
 
