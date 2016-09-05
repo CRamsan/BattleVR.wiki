@@ -5,7 +5,7 @@ Battle VR is still in prototype phase but this is what the past, present and fut
 - ~~Add dummy graphics~~
 - Add multiple weapons
 - Add game objective
-- Complete a game session E2E
+- ~~~Complete a game session E2E~~~
 
 ## ~~Prototype 2~~
 - Added UI and menus
