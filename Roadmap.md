@@ -8,13 +8,13 @@ Battle VR is still in prototype phase but this is what the past, present and fut
 - ~~Complete a game session E2E~~
 
 ## ~~Prototype Phase 2~~
-- Added UI and menus
-- Added networking
-- Create/join games
-- Main menu and game menu
+- ~~Added UI and menus~~
+- ~~Added networking~~
+- ~~Create/join games~~
+- ~~Main menu and game menu~~
 
 ## ~~Prototype Phase 1~~
-- Leaned Unity
-- Enabled VR
-- Flying ship, moved like a drone
-- Shotting and physics
+- ~~Leaned Unity~~
+- ~~Enabled VR~~
+- ~~Flying ship, moved like a drone~~
+- ~~Shotting and physics~~
