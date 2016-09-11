@@ -9,13 +9,11 @@ BattleVR is still in active development. As of 25/7/16 the goal of this phase is
 
 ##Prerequisites
 
-This project has been tested with Unity 5.3, MonoDevelop and Vistual Studio Community 2015 under Windows 10.
+This project has been tested with Unity 5.3, MonoDevelop and Vistual Studio Community 2015 under Windows 10. The game can be deployed to PC and Android. But while in VR mode in Android there is a critical bug that crashes the game after trying to exit a game and going to the main menu.
 
 - Clone the project
 ```git clone https://github.com/CRamsan/BattleVR.git```
 - Now download the external assets needed from the AssetStore:
-  - Curved UI
-  - Skybox Volume 2(Nebula)
-
->**Note:**
-> CurvedUI requires a license for it to be used.
+  - Dark Future Music
+  - Futuristic Weapons Set
+  - Skybox Volume 2 (Nebula)
