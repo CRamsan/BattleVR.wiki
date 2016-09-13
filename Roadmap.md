@@ -1,6 +1,6 @@
 Battle VR is still in prototype phase but this is what the past, present and future plans are.
 
-## Prototype Final Phase
+## Alpha 1
 - Fix critical bugs
 - Add code foundations for 3d models and audio
 - User placeholder assets
