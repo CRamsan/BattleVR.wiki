@@ -11,6 +11,8 @@ Currently the goals for Battle VR are as follow:
 
 The gameplay of Battle VR is based on space combat with 6 degrees of freedom. The player can shoot and deploy other objects in space to attack or defend their objectivs. The game will be based on a game session where two teams will fight to achieve an objective, this can be something like destroy the enemy Capital Ship, deathmatch or capture the flag.
 
+For a reference you can look at this video: [link](https://www.youtube.com/watch?v=n-U2D8cWcuM)
+
 ## User Interface
 
 The initial plan wsa to design a UI that would have been only controlled with the controller, but the gaze has proven to be a really good solution. Other than that, currently the UI is bare bones and is only used for menus.
