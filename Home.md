@@ -17,3 +17,4 @@ This project has been tested with Unity 5.3, MonoDevelop and Vistual Studio Comm
   - Dark Future Music
   - Futuristic Weapons Set
   - Skybox Volume 2 (Nebula)
+  - 3D Games Effects Pack Free
